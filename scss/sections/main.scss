@@ -1,6 +1,9 @@
-@use "abstracts/variables" as *;
-@use "boutons";
-@use "header";
+@use "../abstracts/variables";
+@use "../components/boutons";
+@use "../layout/header";
+@use "../sections/hero";
+@use "../sections/articles";
+
 
 
 

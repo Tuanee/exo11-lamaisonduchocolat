@@ -1,0 +1,92 @@
+.buttons_style {
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+  font-size: small;
+  font-weight: 800;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+
+.buttons_style a {
+  text-decoration: none;
+  color: #767676;
+}
+
+.logo {
+  font-family: "Crete Round", serif;
+  font-weight: 800;
+  font-style: normal;
+  color: #747474;
+}
+
+h1 span {
+  color: #E83B89;
+}
+
+header {
+  text-align: center;
+  margin: 2em;
+  margin-bottom: -10px;
+}
+
+.hero {
+  height: 400px;
+  background-color: aquamarine;
+  background-image: url(../images/main.jpg);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  font-size: 2rem;
+  justify-content: space-evenly;
+  color: #FFFFFF;
+}
+
+.hero span {
+  font-weight: 800;
+}
+
+.hero_button {
+  background: #E83B89;
+  border: #E83B89;
+  padding: 10px;
+  padding-left: 25px;
+  padding-right: 25px;
+  color: #FFFFFF;
+}
+
+.articles {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: space-evenly;
+  height: 1000px;
+}
+
+article {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+article img {
+  height: 100px;
+  width: 100px;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+/*# sourceMappingURL=main.css.map */
